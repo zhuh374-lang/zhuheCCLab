@@ -1,0 +1,233 @@
+body {
+    background: white;
+    color: #222222;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    margin: 20px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu a {
+    width: 10vw;
+    min-width: 64px;
+}
+
+#artworks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px 16px;
+}
+
+#artworks img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1535 / 1000;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+#artworks p {
+    margin: 12px 0 0;
+    font-family: monospace;
+    font-size: 14px;
+    color: #777;
+}
+
+.title {
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 79px;
+    font-weight: 400;
+    text-align: center;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 0;
+}
+
+.intro {
+    font-family: "Diatype Variable", "Helvetica Neue", sans-serif;
+    font-size: 42px;
+    font-weight: 480;
+    text-align: center;
+    max-width: 1130px;
+    margin: 64px auto 24px;
+}
+
+#place {
+    background: rgb(238, 244, 232);
+    cursor: url("image/bamboocursor.png") 16 16, auto;
+}
+
+#place a {
+    cursor: url("image/bamboocursor.png") 16 16, pointer;
+}
+
+.projectnav {
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: 800;
+}
+
+.projecttitle {
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 79px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.projectimage {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+.projectintro {
+    font-family: "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    text-align: center;
+    margin: 64px auto 24px;
+}
+
+.projectcategory {
+    font-size: 16px;
+    font-weight: 300;
+    text-align: center;
+    margin: 64px 0 72px;
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.projectsource {
+    text-align: center;
+    text-decoration: underline;
+}
+
+#process {
+    margin: 72px 0;
+    text-align: center;
+}
+
+#process img {
+    width: 29%;
+    margin: 12px 1.5%;
+}
+
+#process p {
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+#face {
+    background: rgb(255, 249, 230);
+    cursor: url("image/smilecursor.png") 16 16, auto;
+}
+
+#face a {
+    cursor: url("image/smilecursor.png") 16 16, pointer;
+}
+
+#clock {
+    background: rgb(237, 247, 252);
+    cursor: url("image/dropcursor.png") 16 16, auto;
+}
+
+#clock a {
+    cursor: url("image/dropcursor.png") 16 16, pointer;
+}
+
+#corpse {
+    background: rgb(249, 255, 233);
+    cursor: url("image/charactercursor.png") 16 16, auto;
+}
+
+#corpse a {
+    cursor: url("image/charactercursor.png") 16 16, pointer;
+}
+
+#illusion {
+    background: rgb(253, 241, 255);
+    cursor: url("image/crystalcursor.png") 16 16, auto;
+}
+
+#illusion a {
+    cursor: url("image/crystalcursor.png") 16 16, pointer;
+}
+
+#data {
+    background: rgb(239, 248, 253);
+    cursor: url("image/sunflowercursor.png") 16 16, auto;
+}
+
+#data a {
+    cursor: url("image/sunflowercursor.png") 16 16, pointer;
+}
+
+#origin {
+    background: rgb(243, 248, 238);
+    cursor: url("image/lilycursor.png") 16 16, auto;
+}
+
+#origin main {
+    margin: 0 -20px;
+}
+
+#origin canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+}
+
+#origin a {
+    cursor: url("image/lilycursor.png") 16 16, pointer;
+}
+
+#air {
+    cursor: url("image/cloudcursor.png") 16 16, auto;
+}
+
+#air a {
+    cursor: url("image/cloudcursor.png") 16 16, pointer;
+}
+
+#place canvas,
+#clock canvas,
+#corpse canvas,
+#face canvas,
+#illusion canvas,
+#data canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+    margin: 0 auto;
+}
+
+#face canvas,
+#clock canvas,
+#illusion canvas,
+#data canvas {
+    width: 90vh !important;
+}
+
+#corpse canvas {
+    width: 60vh !important;
+}
